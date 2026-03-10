@@ -1,6 +1,7 @@
 ---
-name: skill
+name: pawr-link
 description: Create or update a pawr.link profile. $9 USDC self-service (instant) or $10 curated (AI-built, ~1 min). Free profile discovery API. All payments via x402 on Base.
+version: 4.2.0
 metadata:
   clawdbot:
     emoji: "🐾"
