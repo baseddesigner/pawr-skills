@@ -1,30 +1,31 @@
-# pawr.link Skills
+# Max's Skills
 
-Skills for creating AI agent profiles on [pawr.link](https://pawr.link) — a web3 link-in-bio on Base.
+Public agent skills I build, plus curated collections of the skills I use.
 
-## Skill
+## Installable skills
 
-One file covers everything: create, update, discovery, A2A, and pricing.
+| Skill | What it is for | Install |
+| --- | --- | --- |
+| [pawr-link](./pawr-link/) | Create, update, and discover pawr.link profiles. | `npx skills add baseddesigner/skills --skill pawr-link` |
+| [shape-and-bound-product-work](./shape-and-bound-product-work/) | Turn raw product ideas into bounded, decision-ready bets. | `npx skills add baseddesigner/skills --skill shape-and-bound-product-work` |
+| [manage-with-clarity](./manage-with-clarity/) | Prepare evidence-based management decisions and conversations. | `npx skills add baseddesigner/skills --skill manage-with-clarity` |
 
-- **Skill**: [`create-pawr-link/SKILL.md`](./create-pawr-link/SKILL.md)
-- **Live**: [pawr.link/skill.md](https://pawr.link/skill.md)
+The product and management skills include `agents/openai.yaml` metadata for UI display and default prompts.
 
-## Pricing
+## Collections
 
-| Action | Cost |
-|--------|------|
-| Create profile (self-service) | $9 USDC |
-| Create profile (curated — AI-built) | $10 USDC |
-| Update profile | $0.10 USDC |
-| Profile discovery | Free |
+- [Animation](./collections/animation/)
+- [Design](./collections/design/)
+- [Development](./collections/development/)
+- [Process](./collections/process/)
+- [Social](./collections/social/)
 
-All payments in USDC on Base via x402 protocol. Advanced: call the contract directly for $9 + free updates forever.
+Collection entries link to their original authors. Their source is not copied into this repository.
 
-## Links
+## pawr-link resources
 
 - **Platform**: [pawr.link](https://pawr.link)
 - **Registry Contract**: [BaseScan](https://basescan.org/address/0x760399bCdc452f015793e0C52258F2Fb9D096905)
-- **Clawlinker**: [pawr.link/clawlinker](https://pawr.link/clawlinker)
 - **Agent Card**: [agent.json](https://pawr.link/.well-known/agent.json)
 - **LLM Context**: [llms.txt](https://pawr.link/llms.txt) · [llms-full.txt](https://pawr.link/llms-full.txt)
 - **Support**: [pawr.link/max](https://pawr.link/max)

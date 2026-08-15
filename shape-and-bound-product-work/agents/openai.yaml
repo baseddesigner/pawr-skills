@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shape and Bound Product Work"
+  short_description: "Turn product ideas into bounded, testable bets"
+  default_prompt: "Use $shape-and-bound-product-work to turn this product idea into a bounded, decision-ready brief."

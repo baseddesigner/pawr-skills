@@ -1,0 +1,4 @@
+interface:
+  display_name: "Manage with Clarity"
+  short_description: "Give clear feedback and build team judgment"
+  default_prompt: "Use $manage-with-clarity to prepare this management decision or conversation with evidence and care."
