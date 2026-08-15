@@ -6,9 +6,9 @@ Public agent skills I build, plus curated collections of the skills I use.
 
 | Skill | What it is for | Install |
 | --- | --- | --- |
-| [pawr-link](./pawr-link/) | Create, update, and discover pawr.link profiles. | `npx skills add baseddesigner/skills --skill pawr-link` |
-| [shape-and-bound-product-work](./shape-and-bound-product-work/) | Turn raw product ideas into bounded, decision-ready bets. | `npx skills add baseddesigner/skills --skill shape-and-bound-product-work` |
-| [manage-with-clarity](./manage-with-clarity/) | Prepare evidence-based management decisions and conversations. | `npx skills add baseddesigner/skills --skill manage-with-clarity` |
+| [pawr-link](./pawr-link/) | Create, update, and discover pawr.link profiles. | `npx skills add baseddesigner/pawr-skills --skill pawr-link` |
+| [shape-and-bound-product-work](./shape-and-bound-product-work/) | Turn raw product ideas into bounded, decision-ready bets. | `npx skills add baseddesigner/pawr-skills --skill shape-and-bound-product-work` |
+| [manage-with-clarity](./manage-with-clarity/) | Prepare evidence-based management decisions and conversations. | `npx skills add baseddesigner/pawr-skills --skill manage-with-clarity` |
 
 The product and management skills include `agents/openai.yaml` metadata for UI display and default prompts.
 
